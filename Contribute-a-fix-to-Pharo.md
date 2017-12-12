@@ -63,6 +63,8 @@ From your iceberg window, click on "Clone repository" and complete the required 
 - Local directory: The place where you want to store it (you can let default value if you do not want to point to a specific place)
 - Code subdirectory: src
 
+![](figures/iceberg-clone-dialog.png)
+
 #### Option 2: if you make (or already have) an external pharo clone
 
 Make an external clone if you don't have one.
@@ -84,10 +86,11 @@ From your iceberg window, click on "add local repository" option, and complete t
 - Local directory: The place where your git clone is (WHITOUT including "src" directory, this will go in the next field)
 - Code subdirectory: src
 
+![](figures/iceberg-clone-dialog.png)
+
 You will see something like this: 
 
 ![](figures/iceberg_pharo_configured.png)
-
 
 #### Tell iceberg about pharo-project
 
