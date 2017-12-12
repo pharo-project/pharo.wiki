@@ -42,7 +42,8 @@ You will need to set a valid set of credentials in your system to be able to wor
 
 - in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). 
 	- You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
-	- Then you need to execute in your image playground:
+	- Then you need to go to settings browser, search for "Use custom SSH keys" and complete your data there.
+	- Alternatively, you can execute in your image playground:
 ```smalltalk
 IceCredentialsProvider useCustomSsh: true.
 IceCredentialsProvider sshCredentials
