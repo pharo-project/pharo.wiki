@@ -103,6 +103,8 @@ You can click on the Add remote option and configure a remote with a name and re
 
 You need to add pharo repository as a remote (git@github.com:pharo-project/pharo.git).  
 
+![](figures/iceberg-add-remote.png)
+
 ## Step 1: Opening an issue
 
 The process of contributing to pharo starts by opening an issue. Please, address yourself to the [fogbugz issue tracker](https://pharo.fogbugz.com/f/).
