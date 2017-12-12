@@ -26,7 +26,7 @@ Go to [pharo github's repository](https://github.com/pharo-project/pharo) and cl
 
 To be able to contribute to Pharo, you need a pharo git repository.
 
-##### Setting credentials 
+##### Pre-requisite: Setting credentials 
 
 You will need to set a valid set of credentials in your system to be able to work with Pharo. In case you use SSH (the default way), you will need to make sure those keys are available. In case they are not (and you will notice as soon as you try to clone a project or commit a change into one), you can add them following this steps: 
 
@@ -40,7 +40,9 @@ You will need to set a valid set of credentials in your system to be able to wor
     ssh-add ~/.ssh/id_rs
 ```
 
-- in windows is more complicated, you need to execute in your image playground: 
+- in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). 
+	- You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
+	- Then you need to execute in your image playground:
 ```smalltalk
 IceCredentialsProvider useCustomSsh: true.
 IceCredentialsProvider sshCredentials
@@ -48,7 +50,7 @@ IceCredentialsProvider sshCredentials
 	privateKey: 'path\to\ssh\id_rsa'
 ```
 
-> pro tip: this can be used too in case you have a non default key file, you just need to replace "id_rsa" with your file name.
+> _Pro Tip:_: this can be used too in case you have a non default key file, you just need to replace "id_rsa" with your file name.
 
 #### Option 1: if you want to clone a fresh pharo repository
 
@@ -84,6 +86,18 @@ From your iceberg window, click on "add local repository" option, and complete t
 You will see something like this: 
 
 ![](figures/iceberg_pharo_configured.png)
+
+
+#### Tell iceberg about pharo-project
+
+Once iceberg is configured, you need to tell him about `pharo-project` to be able to submit changes.  
+Remote repositories are called **remotes** in git. You can configure them by going to the remotes tab in the repository.
+
+![](figures/iceberg_pharo_remotes.png)
+
+You can click on the Add remote option and configure a remote with a name and repository url.
+
+You need to add pharo repository as a remote (git@github.com:pharo-project/pharo.git).  
 
 ## Step 1: Opening an issue
 
