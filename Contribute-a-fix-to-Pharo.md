@@ -83,7 +83,7 @@ Otherwise, you can use your preferred graphical tool such as SourceTree, GitKrak
 
 From your iceberg window, click on "add local repository" option, and complete the required fields: 
 
-- Local directory: The place where your git clone is (WHITOUT including "src" directory, this will go in the next field)
+- Local directory: The place where your git clone is (WITHOUT including "src" directory, this will go in the next field)
 - Code subdirectory: src
 
 ![](figures/iceberg-clone-dialog.png)
