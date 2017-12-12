@@ -90,14 +90,14 @@ From your iceberg window, click on "add local repository" option, and complete t
 
 You will see something like this: 
 
-![](figures/iceberg_pharo_configured.png)
+![](figures/iceberg-pharo-configured.png)
 
 #### Tell iceberg about pharo-project
 
 Once iceberg is configured, you need to tell him about `pharo-project` to be able to submit changes.  
 Remote repositories are called **remotes** in git. You can configure them by going to the remotes tab in the repository.
 
-![](figures/iceberg_pharo_remotes.png)
+![](figures/iceberg-pharo-remotes.png)
 
 You can click on the Add remote option and configure a remote with a name and repository url.
 
@@ -107,7 +107,7 @@ You need to add pharo repository as a remote (git@github.com:pharo-project/pharo
 
 The process of contributing to pharo starts by opening an issue. Please, address yourself to the [fogbugz issue tracker](https://pharo.fogbugz.com/f/).
 
-![](figures/fogbugz_home.png)
+![](figures/fogbugz-home.png)
 
 Click on **New Case** and:
  - Put a title to it
@@ -127,31 +127,31 @@ Once you have modifications in your image, it's time to push those changes to yo
 
 Iceberg already automatizes some of these things. Go back to iceberg, right click on the pharo repository and go to the _Pharo_ entry. You'll see the option _Create new branch from Fogbugz issue_.
 
-![](figures/iceberg_pharo_plugin.png)
+![](figures/iceberg-pharo-plugin.png)
 
 That will open a popup where you can set the number of the issue you created, and when focus is lost, it will autocomplete the issue name.
 
-![](figures/iceberg_pharo_new_branch.png)
+![](figures/iceberg-pharo-new-branch.png)
 
 Click on accept and iceberg will create and checkout the new branch.
 
 To commit your changes into your branch, select the repository and do a **synchronize**.
 
-![](figures/iceberg_pharo_synchronize.png)
+![](figures/iceberg-pharo-synchronize.png)
 
 That will calculate the differences between the checked-out branch and your image, show you the tree with the differences and let you commit (and push).
 
-![](figures/iceberg_pharo_changes.png)
+![](figures/iceberg-pharo-changes.png)
 
 ## Step 3: Issue a pull request
 
 Once you have done and commited all your work, you need to push it and create a pull request. Right click on the repository and go to the **Github plugin**.
 
-![](figures/iceberg_github_plugin.png)
+![](figures/iceberg-github-plugin.png)
 
 Select the option **Create pull request** and select as target branch pharo's _development_ branch.
 
-![](figures/iceberg_pull_request.png)
+![](figures/iceberg-pull-request.png)
 
 And issue the pull request!
 
@@ -163,7 +163,7 @@ Then go back to your issue entry in fogbugz, set its state to _Fix Review Needed
 
 If you go to github, you'll see your pull request open and that some checks are running.
 
-![](figures/pr_checks.png)
+![](figures/pr-checks.png)
 
 You can click in details to go see the jenkins job validating the pull request.
 
