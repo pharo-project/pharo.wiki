@@ -92,16 +92,13 @@ You will see something like this:
 
 ![](figures/iceberg-pharo-configured.png)
 
-#### Tell iceberg about pharo-project
+### Tell iceberg about pharo-project
 
-Once iceberg is configured, you need to tell him about `pharo-project` to be able to submit changes.  
-Remote repositories are called **remotes** in git. You can configure them by going to the remotes tab in the repository.
+Once iceberg is configured, you need to tell it about `pharo-project` (the repository you forked on github) to be able to submit changes.  Remote repositories are called **remotes** in git. You can configure them by going to the remotes tab in the repository.
 
 ![](figures/iceberg-pharo-remotes.png)
 
-You can click on the Add remote option and configure a remote with a name and repository url.
-
-You need to add pharo repository as a remote (git@github.com:pharo-project/pharo.git).  
+You can click on the Add remote option and configure a remote with a name and repository url. You need to add pharo repository as a remote (git@github.com:pharo-project/pharo.git).  
 
 ![](figures/iceberg-add-remote.png)
 
