@@ -132,7 +132,7 @@ That will open a popup where you can set the number of the issue you created, an
 
 ![](figures/iceberg-pharo-new-branch.png)
 
-Click on accept and iceberg will create and checkout the new branch.
+Click on +Create and iceberg will create and checkout the new branch.
 
 To commit your changes into your branch, select the repository and do a **synchronize**.
 
