@@ -134,11 +134,11 @@ That will open a popup where you can set the number of the issue you created, an
 
 Click on +Create and iceberg will create and checkout the new branch.
 
-To commit your changes into your branch, select the repository and do a **synchronize**.
+To commit your changes into your branch, select the repository and do a **synchronize**. That will calculate the differences between the checked-out branch and your image, show you the tree with the differences and let you commit (and push).
 
 ![](figures/iceberg-pharo-synchronize.png)
 
-That will calculate the differences between the checked-out branch and your image, show you the tree with the differences and let you commit (and push).
+Commit your changes. You should Commit and Push so that your changes get pushed to your github repository. 
 
 ![](figures/iceberg-pharo-changes.png)
 
