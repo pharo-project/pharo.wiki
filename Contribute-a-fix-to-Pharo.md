@@ -88,7 +88,7 @@ From your iceberg window, click on "add local repository" option, and complete t
 
 ![](figures/iceberg-clone-dialog.png)
 
-You will see something like this: 
+You may need to invoke synchronize if you see uncommited changes. At the end you will see something like this: 
 
 ![](figures/iceberg-pharo-configured.png)
 
