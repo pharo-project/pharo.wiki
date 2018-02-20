@@ -1,3 +1,8 @@
+## Video Tutorial
+
+Watch the video from the [Pharo TechTalk February 2018](https://www.youtube.com/watch?v=VW7XrFjnbyw) for a step by step tutorial.
+
+
 ## Step 0: Setting up the development environment
 
 ### Download and launch latest 7.0 pharo:
