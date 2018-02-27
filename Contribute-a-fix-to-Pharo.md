@@ -91,7 +91,7 @@ From your iceberg window, click on "add local repository" option, and complete t
 - Local directory: The place where your git clone is (WITHOUT including "src" directory, this will go in the next field)
 - Code subdirectory: src
 
-![](figures/iceberg-clone-dialog.png)
+![](figures/iceberg-clone-import-dialog.png)
 
 You may need to invoke "Synchronize repository..." if you see uncommited changes. At the end you will see something like this: 
 
