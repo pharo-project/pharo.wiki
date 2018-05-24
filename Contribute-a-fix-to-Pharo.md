@@ -82,7 +82,7 @@ You can then choose to search in your disk for an existing clone or to clone a n
 
 Once the repository has a clone, it will check the repository status and most probably you'll find out that your repository is in **Fetch required** state.
 
-### Solving the Fetch Required
+### Solving the Fetch Requiredg
 
 **Fetch Required** means that your image was built from a commit that cannot be found in your repository.
 In other words, we need to update your repository, doing a fetch (more details of it in the [Glossary](Iceberg-glossary)).
@@ -93,18 +93,6 @@ If you click again on the repair action, you'll see that there are other repair 
 Usually, if you already have all your remotes correctly configured, doing a fetch will put you in a **Detached Working Copy ** state. 
 
 ![](figures/6.repair-fetch-required.png)
-
-### Solving the Detached Working Copy
-
-**Detached Working Copy** means that the image commit does not correspond with the repository commit (more details of it in the [Glossary](Iceberg-glossary)). At this point, we need to synchronize both to be able to work.
-
-![](figures/7.detached-working-copy.png)
-
-Most of the times, the easier thing to do in this case is to just create a new branch.
-If you already know which issue you'll be working on, you can create a branch using the "New branch from issue" option.
-Otherwise, a nice alternative is to create a temporary branch like **temp/synch** that you can later on remove.
-
-![](figures/8.create-new-branch.png)
 
 ## Step 2: Opening an issue
 
@@ -128,23 +116,17 @@ Once you have modifications in your image, it's time to push those changes to yo
  - you create a local branch for the issue
  - you issue a pull request of that issue to the main pharo development branch
 
-Iceberg already automatizes some of these things. Go back to iceberg, right click on the pharo repository and go to the _Pharo_ entry. You'll see the option _Create new branch from Fogbugz issue_.
+### Solving the Detached Working Copy
 
-![](figures/iceberg-pharo-plugin.png)
+**Detached Working Copy** means that the image commit does not correspond with the repository commit (more details of it in the [Glossary](Iceberg-glossary)). At this point, we need to synchronize both to be able to work.
 
-That will open a popup where you can set the number of the issue you created, and when focus is lost, it will autocomplete the issue name.
+![](figures/7.detached-working-copy.png)
 
-![](figures/iceberg-pharo-new-branch.png)
+Most of the times, the easier thing to do in this case is to just create a new branch.
+If you already know which issue you'll be working on, you can create a branch using the "New branch from issue" option.
+Otherwise, a nice alternative is to create a temporary branch like **temp/synch** that you can later on remove.
 
-Click on +Create and iceberg will create and checkout the new branch.
-
-To commit your changes into your branch, select the repository and do a **synchronize**. That will calculate the differences between the checked-out branch and your image, show you the tree with the differences and let you commit (and push).
-
-![](figures/iceberg-pharo-synchronize.png)
-
-Commit your changes. You should Commit and Push so that your changes get pushed to your github repository. 
-
-![](figures/iceberg-pharo-changes.png)
+![](figures/8.create-new-branch.png)
 
 ## Step 4: Issue a pull request
 
