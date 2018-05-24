@@ -1,6 +1,6 @@
 ## Video Tutorial
 
-Watch the video from the [Pharo TechTalk February 2018](https://www.youtube.com/watch?v=VW7XrFjnbyw) for a step by step tutorial.
+> Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watch?v=PK2yCu2rWCc&feature=youtu.be).
 
 
 ## Step 0: Setting up the development environment
@@ -58,56 +58,55 @@ IceCredentialsProvider sshCredentials
 
 > _Pro Tip:_: this can be used too in case you have a non default key file, you just need to replace "id_rsa" with your file name.
 
-#### Option 1: if you want to clone a fresh pharo repository
+## Step 1. Setting up your repository
 
-> For windows users: you may encounter some problems to manage files with long names. In case you have problems, please try with **Option 2**.
+Pharo7 image comes with a pre-configured Pharo repository.
+This repository will most be in state "Local Repository Missing". This means that the image does not find a pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
 
-From your iceberg window, click on "Clone repository" and complete the required fields: 
 
-- Remote URL: git@github.com:[YOUR_GITHUB_USER]/pharo.git 
-- Local directory: The place where you want to store it (you can let default value if you do not want to point to a specific place)
-- Code subdirectory: src
+![](figures/1.repository-missing.png)
 
-![](figures/iceberg-clone-dialog.png)
+### Repairing local repository missing
 
-#### Option 2: if you make (or already have) an external pharo clone
+To solve this situation, you need to rebind your repository with a clone in disk.
+You will be proposed with the repair menu item/button.
+![](images/2.repair.png)
 
-Make an external clone if you don't have one.
+And clicking on it will show you the repair view, showing an explanation of the current situation and some proposed solutions:
 
-> For windows users: you may encounter some problems to manage files with long names. Use the [following workaround](http://pingec.si/blog/articles/msysgit-longpath/) to solve them.
+![](images/3.repair-missing.png)
 
-From the command line, you can clone your fork of the pharo repository using the following:
+You can then choose to search in your disk for an existing clone or to clone a new repository.
 
-```bash
-$ git clone git@github.com:[YOUR_GITHUB_USER]/pharo.git
-```
+![](figures/4.clone.png)
 
-Otherwise, you can use your preferred graphical tool such as SourceTree, GitKraken, SmartGit, GitExtensions, TortoiseGit, etc.
+Once the repository has a clone, it will check the repository status and most probably you'll find out that your repository is in **Fetch required** state.
 
-##### Import your clone into iceberg
+### Solving the Fetch Required
 
-From your iceberg window, click on "add local repository" option, and complete the required fields: 
+**Fetch Required** means that your image was built from a commit that cannot be found in your repository.
+In other words, we need to update your repository, doing a fetch (more details of it in the [Glossary](Iceberg-glossary)).
 
-- Local directory: The place where your git clone is (WITHOUT including "src" directory, this will go in the next field)
-- Code subdirectory: src
+![](figures/5.fetch-required.png)
 
-![](figures/iceberg-clone-import-dialog.png)
+If you click again on the repair action, you'll see that there are other repair actions available.
+Usually, if you already have all your remotes correctly configured, doing a fetch will put you in a **Detached Working Copy ** state. 
 
-You may need to invoke "Synchronize repository..." if you see uncommited changes. At the end you will see something like this: 
+![](figures/6.repair-fetch-required.png)
 
-![](figures/iceberg-pharo-configured.png)
+### Solving the Detached Working Copy
 
-### Tell iceberg about pharo-project
+**Detached Working Copy** means that the image commit does not correspond with the repository commit (more details of it in the [Glossary](Iceberg-glossary)). At this point, we need to synchronize both to be able to work.
 
-Once iceberg is configured, you need to tell it about `pharo-project` (the repository you forked on github) to be able to submit changes.  Remote repositories are called **remotes** in git. You can configure them by going to the remotes tab in the repository.
+![](figures/7.detached-working-copy.png)
 
-![](figures/iceberg-pharo-remotes.png)
+Most of the times, the easier thing to do in this case is to just create a new branch.
+If you already know which issue you'll be working on, you can create a branch using the "New branch from issue" option.
+Otherwise, a nice alternative is to create a temporary branch like **temp/synch** that you can later on remove.
 
-You can click on the Add remote option and configure a remote with a name and repository url. You need to add pharo repository as a remote (git@github.com:pharo-project/pharo.git).  
+![](figures/8.create-new-branch.png)
 
-![](figures/iceberg-add-remote.png)
-
-## Step 1: Opening an issue
+## Step 2: Opening an issue
 
 The process of contributing to pharo starts by opening an issue. Please, address yourself to the [fogbugz issue tracker](https://pharo.fogbugz.com/f/).
 
@@ -122,7 +121,7 @@ Click on **New Case** and:
  - Write a description
  - And finally click on **open**
  
-## Step 2: Work on your image and push your change
+## Step 3: Work on your image and push your change
 
 Once you have modifications in your image, it's time to push those changes to your fork and make a pull request. To do that, we enforce the following process:
 
@@ -147,7 +146,7 @@ Commit your changes. You should Commit and Push so that your changes get pushed 
 
 ![](figures/iceberg-pharo-changes.png)
 
-## Step 3: Issue a pull request
+## Step 4: Issue a pull request
 
 Once you have done and commited all your work, you need to push it and create a pull request. Right click on the repository and go to the **Github plugin**.
 
