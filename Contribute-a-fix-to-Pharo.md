@@ -1,3 +1,6 @@
+This tutorial shows how to contribute to Pharo using [Iceberg](https://github.com/pharo-vcs/iceberg.git).
+For more information about Iceberg, check its wiki [in here](https://github.com/pharo-vcs/iceberg/wiki).
+
 ## Video Tutorial
 
 > Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watch?v=PK2yCu2rWCc&feature=youtu.be).
