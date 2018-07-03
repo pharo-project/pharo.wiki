@@ -40,7 +40,7 @@ You will need to set a valid set of credentials in your system to be able to wor
 
 - in linux, execute in your shell: 
 ```bash
-    ssh-add ~/.ssh/id_rs
+    ssh-add -K ~/.ssh/id_rs
 ```
 
 - in macOS, execute in your shell: 
