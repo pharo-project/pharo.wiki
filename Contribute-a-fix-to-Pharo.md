@@ -40,12 +40,12 @@ You will need to set a valid set of credentials in your system to be able to wor
 
 - in linux, execute in your shell: 
 ```bash
-    ssh-add ~/.ssh/id_rs
+    ssh-add ~/.ssh/id_rsa
 ```
 
 - in macOS, execute in your shell: 
 ```bash
-    ssh-add -K ~/.ssh/id_rs
+    ssh-add -K ~/.ssh/id_rsa
 ```
 
 - in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). 
