@@ -85,7 +85,7 @@ You can then choose to search in your disk for an existing clone or to clone a n
 
 Once the repository has a clone, it will check the repository status and most probably you'll find out that your repository is in **Fetch required** state.
 
-### Solving the Fetch Requiredg
+### Solving the Fetch Required
 
 **Fetch Required** means that your image was built from a commit that cannot be found in your repository.
 In other words, we need to update your repository, doing a fetch (more details of it in the [Glossary](Iceberg-glossary)).
@@ -99,18 +99,14 @@ Usually, if you already have all your remotes correctly configured, doing a fetc
 
 ## Step 2: Opening an issue
 
-The process of contributing to pharo starts by opening an issue. Please, address yourself to the [fogbugz issue tracker](https://pharo.fogbugz.com/f/).
+The process of contributing to pharo starts by opening an issue. Please, address yourself to the [issue tracker](https://pharo.fogbugz.com/f/).
 
-![](figures/fogbugz-home.png)
+![](figures/issue-tracker-home.png)
 
-Click on **New Case** and:
+Click on **New issue** and:
  - Put a title to it
- - Select the corresponding sub-project
- - Set Pharo7 as Milestone
- - Set a category
- - Set a priority
  - Write a description
- - And finally click on **open**
+ - And finally click on **Submit new isue**
  
 ## Step 3: Work on your image and push your change
 
