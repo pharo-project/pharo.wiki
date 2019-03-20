@@ -101,6 +101,9 @@ Usually, if you already have all your remotes correctly configured, doing a fetc
 
 ![](figures/6.repair-fetch-required.png)
 
+> _Pro Tip:_: Usually instead of doing a simple fetch (second option) it is quite powerful to create a branch (first option), give it a name like sync, bottom... This branch is pointing to the point where your repository and image are in sync and this is super useful to be able to checkout it later when you want to do multiple PRs on different and unrelated issues. This way you can go back to a sync state in one click and be super productive. 
+
+
 ## Step 2: Opening an issue
 
 The process of contributing to pharo starts by opening an issue. Please, address yourself to the [issue tracker](https://pharo.fogbugz.com/f/).
