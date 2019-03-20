@@ -8,21 +8,24 @@ For more information about Iceberg, check its wiki [in here](https://github.com/
 
 ## Step 0: Setting up the development environment
 
-### Download and launch latest 7.0 pharo:
+### Download and launch latest 8.0 pharo:
 
-If you have a nice command line environment (wget, readline, bash), download latest development pharo using zeroconf.
+The recommended way to download Pharo is to use the Pharo launcher, which you can get from Pharo download's page.
+Otherwise, if you have a nice command line environment (wget, readline, bash), download latest development pharo using zeroconf.
 
 > _Pro tip_: If you're on windows and you want a nice command line environment, install [msys](http://mingw.org/wiki/msys)
 
 ```bash
-wget -O- get.pharo.org/70+vm | bash
+wget -O- get.pharo.org/64/80+vm | bash
 ./pharo-ui Pharo.image
 ```
 
-If you don't have a command line environment, you can download both image and vm manually from the following links:
+If you don't have a command line environment, you can download both image and vm manually from the following links for windows for example:
 
- - Image: http://files.pharo.org/get-files/70/pharo.zip
- - VM: http://files.pharo.org/get-files/70/pharo-win-stable.zip
+ - Image: http://files.pharo.org/get-files/80/pharo.zip
+ - VM: http://files.pharo.org/get-files/80/pharo-win-stable.zip
+
+Or you can browse the [file server](http://files.pharo.org/) and find the files suiting your environment.
 
 ### Fork the Pharo repository
 
@@ -34,7 +37,7 @@ Go to [pharo github's repository](https://github.com/pharo-project/pharo) and cl
 
 To be able to contribute to Pharo, you need a pharo git repository.
 
-##### Pre-requisite: Setting credentials 
+##### Pre-requisite: Setting credentials
 
 You will need to set a valid set of credentials in your system to be able to work with Pharo. In case you use SSH (the default way), you will need to make sure those keys are available. In case they are not (and you will notice as soon as you try to clone a project or commit a change into one), you can add them following this steps: 
 
@@ -43,10 +46,12 @@ You will need to set a valid set of credentials in your system to be able to wor
     ssh-add ~/.ssh/id_rsa
 ```
 
-- in macOS, execute in your shell: 
+- in OSX, execute in your shell: 
 ```bash
     ssh-add -K ~/.ssh/id_rsa
 ```
+
+Both for OSX and linux you can add such lines in your `.bash_profile` (or the one corresponding to your shell installation) so they are automatically executed on each new shell session.
 
 - in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). 
 	- You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
@@ -63,9 +68,8 @@ IceCredentialsProvider sshCredentials
 
 ## Step 1. Setting up your repository
 
-Pharo7 image comes with a pre-configured Pharo repository.
+A Pharo image comes with a pre-configured Pharo repository.
 This repository will most be in state "Local Repository Missing". This means that the image does not find a pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
-
 
 ![](figures/1.repository-missing.png)
 
