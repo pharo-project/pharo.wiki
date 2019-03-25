@@ -146,9 +146,7 @@ Select the option **Create pull request** and select as target branch pharo's _d
 
 And issue the pull request!
 
-> _Pro Tip:_ It is recommended to put the issue url in the pull request description.
-
-Then go back to your issue entry in fogbugz, set its state to _Fix Review Needed_ and put a link to the pull request as well as other comments related to the solution as description.
+> _Pro Tip:_ If your PR fixes the issue, you can put a keyword "fixes #IssueNumber" in the description to automatically close the issue on merge.
 
 ## Step 4: Follow your pull request
 
@@ -163,4 +161,4 @@ You can click in details to go see the jenkins job validating the pull request.
 Some cleanups are required:
 
  - remove your branch from your fork
- - close the issue
+ - close the issue (this is done automatically if your PR contained "fixes #numberOfIssue")
