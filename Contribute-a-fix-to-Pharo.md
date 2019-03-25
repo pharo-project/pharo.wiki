@@ -77,11 +77,11 @@ This repository will most be in state "Local Repository Missing". This means tha
 
 To solve this situation, you need to rebind your repository with a clone in disk.
 You will be proposed with the repair menu item/button.
-![](images/2.repair.png)
+![](figures/2.repair.png)
 
 And clicking on it will show you the repair view, showing an explanation of the current situation and some proposed solutions:
 
-![](images/3.repair-missing.png)
+![](figures/3.repair-missing.png)
 
 You can then choose to search in your disk for an existing clone or to clone a new repository.
 
@@ -97,7 +97,7 @@ In other words, we need to update your repository, doing a fetch (more details o
 ![](figures/5.fetch-required.png)
 
 If you click again on the repair action, you'll see that there are other repair actions available.
-Usually, if you already have all your remotes correctly configured, doing a fetch will put you in a **Detached Working Copy ** state. 
+Usually, if you already have all your remotes correctly configured, doing a fetch will put you in a **Detached Working Copy** state.
 
 ![](figures/6.repair-fetch-required.png)
 
@@ -106,7 +106,7 @@ Usually, if you already have all your remotes correctly configured, doing a fetc
 
 ## Step 2: Opening an issue
 
-The process of contributing to pharo starts by opening an issue. Please, address yourself to the [issue tracker](https://pharo.fogbugz.com/f/).
+The process of contributing to pharo starts by opening an issue. Please, address yourself to the [issue tracker](https://github.com/pharo-project/pharo/issues).
 
 ![](figures/issue-tracker-home.png)
 
