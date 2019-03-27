@@ -2,4 +2,4 @@
 The Pharo wiki can be found [here](https://github.com/pharo-project/pharo/wiki) 
 
 # Other pages here
-- [contribute to Pharo](Contribute-a-fix-to-Pharo)
+- [Contribute to Pharo](Contribute-a-fix-to-Pharo)
