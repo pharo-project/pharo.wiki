@@ -16,6 +16,12 @@ We have installed some bots to help us with the keeping the issue tracker up to 
 * https://github.com/probot/stale
 * Issues: daysUntilStale: 240, daysUntilClose: 60
 * Pulls: daysUntilStale: 20, daysUntilClose: 10
+
+### Review Tagger
+* Tags issues with PR to have "review" tag
+* uses https://waffle.io
+* will stop working in May 2019
+
 ### Reminders
 * https://probot.github.io/apps/reminders/
 * Use the /remind slash command to set a reminder on any comment box on GitHub and you'll get a ping about it again when the reminder is due.
