@@ -17,5 +17,4 @@ Non-Code Related:
 * [Website improvements and content fixes](https://github.com/orgs/pharo-project/projects/5)
 * [Continuous Integration Infrastructure](https://github.com/orgs/pharo-project/projects/11)
 
-... and many boards related to sub-systems (e.g. Compiler, Editor...)
-
+... and many boards related to sub-systems (e.g. Compiler, Editor...). See [here](https://github.com/orgs/pharo-project/projects) for the full list.
