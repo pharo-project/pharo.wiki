@@ -1,12 +1,14 @@
 The standard issue tracker view tends to be quite hard to work with as it collects many issues in different states of completion of many, many sub projects.
 
+In addition to the GitHub issue tracker, we therefore are using GitHub projects. These are Kanban-style boards for GitHub issues and Pull Requests. With them we can create project specific TODO lists easily.
+
 To be able to edit the boards, you need to be a member of the pharo-project organisation (ask on the Chat or Mailinglist!)
 
-To make it easier to structure the issues, we are using GitHub Project boards:
+The Projects are at the level of the GitHub organisation:
 
 https://github.com/orgs/pharo-project/projects
 
-There are different kinds of boards, we list here some interesting ones:
+There are many different kinds of boards, we list here some interesting ones:
 
 * [Simple Issues for Beginners](https://github.com/orgs/pharo-project/projects/8)
 * [Issue for the next Sprint](https://github.com/orgs/pharo-project/projects/9)
