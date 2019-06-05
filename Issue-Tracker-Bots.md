@@ -17,11 +17,6 @@ We have installed some bots to help us with the keeping the issue tracker up to 
 * Issues: daysUntilStale: 240, daysUntilClose: 60
 * Pulls: daysUntilStale: 20, daysUntilClose: 10
 
-### Review Tagger
-* Tags issues with PR to have "review" tag
-* uses https://waffle.io
-* will stop working in May 2019
-
 ### Minimum reviews
 * https://probot.github.io/apps/minimum-reviews/
 * Enforce a minimum number of reviews on Pull Requests.
