@@ -4,7 +4,7 @@ For more information about Iceberg, check its wiki [in here](https://github.com/
 ## Video Tutorials
 > Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watchv=PK2yCu2rWCc).
 
-A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Recording](https://www.youtube.com/watch?v= 90T0OSb_Fuo).
+A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Recording](https://www.youtube.com/watch?v=90T0OSb_Fuo).
 
 ## Step 0: Setting up the development environment
 
