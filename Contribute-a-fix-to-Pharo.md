@@ -1,10 +1,10 @@
 This tutorial shows how to contribute to Pharo using [Iceberg](https://github.com/pharo-vcs/iceberg.git).
 For more information about Iceberg, check its wiki [in here](https://github.com/pharo-vcs/iceberg/wiki).
 
-## Video Tutorial
+## Video Tutorials
+> Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watch?v=PK2yCu2rWCc).
 
-> Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watch?v=PK2yCu2rWCc&feature=youtu.be).
-
+A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Recording](https://www.youtube.com/watch?v= 90T0OSb_Fuo).
 
 ## Step 0: Setting up the development environment
 
