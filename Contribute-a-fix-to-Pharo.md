@@ -157,7 +157,7 @@ Select the option **Create pull request** and select as target branch pharo's _d
 
 And issue the pull request!
 
-> _Pro Tip:_ If your PR fixes the issue, you can put a keyword "fixes #IssueNumber" in the description to automatically close the issue on merge.
+> _Pro Tip:_ If your PR fixes the issue, you can put a keyword "fixes #IssueNumber" in the description to automatically close the issue on merge. [https://help.github.com/en/articles/closing-issues-using-keywords](https://help.github.com/en/articles/closing-issues-using-keywords)
 
 ## Step 4: Follow your pull request
 
