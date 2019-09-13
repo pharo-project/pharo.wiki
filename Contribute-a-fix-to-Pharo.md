@@ -1,6 +1,17 @@
 This tutorial shows how to contribute to Pharo using [Iceberg](https://github.com/pharo-vcs/iceberg.git).
 For more information about Iceberg, check its wiki [in here](https://github.com/pharo-vcs/iceberg/wiki).
 
+## In a nutshell
+The general process is summarised as the following steps:
+1. Download the latest version (this is important since I will make sure that you do not have to resync your fork)
+2. Use repair (it will fetch some commits)
+3. Use repair (and create a branch Bottom that will point to the commit of your image). 
+4. Create a branch for the issue you want to work on. 
+5. Code, then commit, then push to YOUR fork
+6. Issue a PullRequest from your fork to Pharo
+7. Check out your Bottom branch and you can step 5
+
+
 ## Video Tutorials
 > Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watchv=PK2yCu2rWCc).
 
