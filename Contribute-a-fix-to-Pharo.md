@@ -173,3 +173,14 @@ Some cleanups are required:
 
  - remove your branch from your fork
  - close the issue (this is done automatically if your PR contained "fixes #numberOfIssue")
+
+## Step 6: Why you do not need to resync your fork with the pharo repo?
+
+No you do not need to explicitly resync your fork. Why? Because when you push your commits, you push also 
+the Pharo commits. 
+But let us look at it in details: 
+When you download an image (imagine that this image contains the **code** of commit3 and that Pharo'repository is at commit5), the repair action will fetch all the commits (up to 5) and put them in your local repository.
+When you create your bottom branch and later from this one create the branch for your fixes (call it myfix), it means that when you will commit your myfix branch all the commits from myfixes and then 3 down will be pushed back to your fork. 
+
+Now if  you download the latest image (imagine with commit6 and that the pharo repo is at commit6 - yes this is the latest image!) when you will push your branch (which here point to commit6), automatically all the commits (6 down) will be pushed to your repo. 
+So your fork will be in sync with Pharo's one. 
