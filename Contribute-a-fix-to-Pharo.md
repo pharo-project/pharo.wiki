@@ -19,7 +19,7 @@ A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Record
 
 ## Step 0: Setting up the development environment
 
-### Download and launch latest 8.0 pharo:
+### Download and launch latest 9.0 pharo:
 
 The recommended way to download Pharo is to use the Pharo launcher, which you can get from Pharo download's page.
 Otherwise, if you have a nice command line environment (wget, readline, bash), download latest development pharo using zeroconf.
@@ -27,14 +27,14 @@ Otherwise, if you have a nice command line environment (wget, readline, bash), d
 > _Pro tip_: If you're on windows and you want a nice command line environment, install [msys](http://mingw.org/wiki/msys)
 
 ```bash
-wget -O- get.pharo.org/64/80+vm | bash
+wget -O- get.pharo.org/64/90+vm | bash
 ./pharo-ui Pharo.image
 ```
 
 If you don't have a command line environment, you can download both image and vm manually from the following links for windows for example:
 
- - Image: http://files.pharo.org/get-files/80/pharo.zip
- - VM: http://files.pharo.org/get-files/80/pharo-win-stable.zip
+ - Image: http://files.pharo.org/get-files/90/pharo.zip
+ - VM: http://files.pharo.org/get-files/90/pharo-win-stable.zip
 
 Or you can browse the [file server](http://files.pharo.org/) and find the files suiting your environment.
 
