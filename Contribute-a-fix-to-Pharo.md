@@ -3,7 +3,7 @@ For more information about Iceberg, check its wiki [in here](https://github.com/
 
 ## In a nutshell
 The general process is summarised as the following steps:
-1. Download the latest version (this is important since I will make sure that you do not have to resync your fork)
+1. Download the latest version (this is important since I will make sure that you do not have to resync your fork manually and also that you are not reverting changes that were already made in Pharo).
 2. Use repair (it will fetch some commits)
 3. Use repair (and create a branch let us called Bottom-123 that will point to the commits of your image). 
 4. Create a new branch for the issue you want to work on. 
@@ -30,8 +30,8 @@ wget -O- get.pharo.org/64/90+vm | bash
 
 If you don't have a command line environment, you can download both image and vm manually from the following links for windows for example:
 
- - Image: http://files.pharo.org/get-files/90/pharo.zip
- - VM: http://files.pharo.org/get-files/90/pharo-win-stable.zip
+- Image: http://files.pharo.org/get-files/90/pharo.zip
+- VM: http://files.pharo.org/get-files/90/pharo-win-stable.zip
 
 Or you can browse the [file server](http://files.pharo.org/) and find the files suiting your environment.
 
@@ -61,7 +61,7 @@ You will need to set a valid set of credentials in your system to be able to wor
 
 Both for OSX and linux you can add such lines in your `.bash_profile` (or the one corresponding to your shell installation) so they are automatically executed on each new shell session.
 
-- in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
+- On windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
 
 Then you need to go to settings browser, search for "Use custom SSH keys" and complete your data there.
 Alternatively, you can execute in your image playground:
@@ -77,13 +77,13 @@ IceCredentialsProvider sshCredentials
 ## Step 1. Setting up your repository
 
 A fresh Pharo image comes with a pre-configured Pharo repository.
-This repository will be in state "Local Repository Missing". This means that the image does not find a pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
+This repository will be in state "Local Repository Missing". This means that the image does not find your forked pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
 
 ![](figures/1.repository-missing.png)
 
 ### Repairing local repository missing
 
-To solve this situation, you need to rebind your repository with a clone in disk.
+To solve this situation, you need to rebind your repository with your local clone.
 You will be proposed with the repair menu item/button.
 ![](figures/2.repair.png)
 
@@ -91,7 +91,7 @@ And clicking on it will show you the repair view, showing an explanation of the 
 
 ![](figures/3.repair-missing.png)
 
-You can then choose to search in your disk for an existing clone or to clone a new repository.
+You can then choose to search in your disk for an existing clone or to clone as a new repository your forked Pharo repository.
 
 ![](figures/4.clone.png)
 
