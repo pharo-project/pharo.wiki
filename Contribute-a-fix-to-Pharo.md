@@ -178,7 +178,7 @@ the Pharo commits.
 But let us look at it in details: 
 
 * When you download an image (imagine that this image contains the **code** of commit3 and that Pharo'repository is at commit5), the repair action will fetch all the commits (up to 5) and put them in your LOCAL repository.
-* When you create your bottom branch (the branch that points to the situation of your image when you downloaded) and later from this one created the branch for your fixes (call it myfix), it means that when you commit your myfix branch all the commits from myfixes and then from commit3 down to the common ancestor between your fork and your local repository  will be pushed back to your fork.  
+* When you create your bottom branch (the branch that points to the situation of your image when you downloaded) and later a child branch for your fixes (call it myfix), it means that when you commit your myfix branch all the commits from myfixes and then from commit3 down to the common ancestor between your fork and your local repository  will be pushed back to your fork.  
 
 Now if  you downloaded the latest image (imagine for commit6 and that the pharo repository is at commit6 - yes this is the latest image!) when you push your branch (which here points to commit6), automatically all the commits (6 down to the common ancestors between your local repo to your fork) will be pushed to your fork. 
 So your fork will be in sync with Pharo's one. 
