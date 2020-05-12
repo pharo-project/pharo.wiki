@@ -162,7 +162,10 @@ If you go to github, you'll see your pull request open and that some checks are 
 
 ![](figures/pr-checks.png)
 
-You can click in details to go see the jenkins job validating the pull request.
+You can click in details to go see the jenkins job validating the pull request. This is always a cool feeling, so enjoy it.
+
+> _Pro Tip:_ Note that if your PR fails because of test failing or you want to integrate feedback provided by reviewed, it is super simple: just continue to commit in your branch. Your Pull Request will be updated with your new changes. 
+
 
 ## Step 5: Once your pull request is integrated
 
@@ -171,7 +174,7 @@ Some cleanups are required:
  - remove your branch from your fork
  - close the issue (this is done automatically if your PR contained "fixes #numberOfIssue")
 
-## Step 6: Why you do not need to resync your fork with the pharo repo?
+## Why you do not need to resync your fork with the pharo repo?
 
 No you do not need to explicitly resync your fork. Why? Because when you push your commits, you push also 
 the Pharo commits. 
