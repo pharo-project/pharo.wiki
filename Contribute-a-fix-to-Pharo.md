@@ -79,8 +79,8 @@ IceCredentialsProvider sshCredentials
 
 ## Step 1. Setting up your repository
 
-A Pharo image comes with a pre-configured Pharo repository.
-This repository will most be in state "Local Repository Missing". This means that the image does not find a pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
+A fresh Pharo image comes with a pre-configured Pharo repository.
+This repository will be in state "Local Repository Missing". This means that the image does not find a pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
 
 ![](figures/1.repository-missing.png)
 
