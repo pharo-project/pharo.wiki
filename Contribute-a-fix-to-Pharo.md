@@ -11,10 +11,7 @@ The general process is summarised as the following steps:
 6. Issue a PullRequest from your fork to Pharo
 7. Check out your Bottom-123 branch and you can restart step 5
 
-
 ## Video Tutorials
-> Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watchv=PK2yCu2rWCc).
-
 A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Recording](https://www.youtube.com/watch?v=90T0OSb_Fuo).
 
 ## Step 0: Setting up the development environment
