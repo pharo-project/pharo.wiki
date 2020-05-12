@@ -64,10 +64,10 @@ You will need to set a valid set of credentials in your system to be able to wor
 
 Both for OSX and linux you can add such lines in your `.bash_profile` (or the one corresponding to your shell installation) so they are automatically executed on each new shell session.
 
-- in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). 
-	- You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
-	- Then you need to go to settings browser, search for "Use custom SSH keys" and complete your data there.
-	- Alternatively, you can execute in your image playground:
+- in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
+
+Then you need to go to settings browser, search for "Use custom SSH keys" and complete your data there.
+Alternatively, you can execute in your image playground:
 ```smalltalk
 IceCredentialsProvider useCustomSsh: true.
 IceCredentialsProvider sshCredentials
