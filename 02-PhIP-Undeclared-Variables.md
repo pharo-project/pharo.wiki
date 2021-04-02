@@ -89,7 +89,7 @@ By late-binding Undeclared access, we could in case that a recompile is not poss
 
 - read and write check if a var has been defined in the meantime on read and write and need to be able to forward to the real var in this case, without recompile.
 
-- We need to support fixing the var access if a compiler is avaiable
+- We need to support fixing the var access if a compiler is available
 	- either at read/write or at definition of vars. The current model does the latter, and I think we should do the same.
 		- read/write checks if a definition has been added and *forwards*
 		- any new definition of variables check if they can fix read/writes of Undeclareds by re-compiling
@@ -101,5 +101,5 @@ By late-binding Undeclared access, we could in case that a recompile is not poss
 - With this in place, we would not need to ask to define variables of "save". We could just compile an Undeclared and the developer fixes it with the gutter "repair" icon or as part of running the tests. Fixing undeclared vars would thus work the same as fixing a DNU.
 As a side effect, we can radically simplify the exception handling in the compiler and remove the "ReparseAfterSourceEditing" mechanism.
 
-- We can simplify the #doesNotUnderstand: on nil, as it now tries to find out if it happens on a nil that comes from a Undefined Global to propose creating classes at executon time.
+- We can simplify the #doesNotUnderstand: on nil, as it now tries to find out if it happens on a nil that comes from a Undefined Global to propose creating classes at execution time.
 
