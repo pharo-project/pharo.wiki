@@ -21,7 +21,7 @@ Others but still important
 # Pharo Improvement Proposals
 
 We are collecting possible future improvements as PhIPs 
-- [Pharo Improvement Proposals](Pharo Improvement Proposals)
+- [Pharo Improvement Proposals](Pharo-Improvement-Proposals)
 
 # Tools for Contributors
 - [Issue Tracker Bots](https://github.com/pharo-project/pharo/wiki/Issue-Tracker-Bots)
