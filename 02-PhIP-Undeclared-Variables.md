@@ -65,7 +65,6 @@ I would argue that this is related, but independent of the idea of late-binding 
 	
 # Would it be a problem to rely on recompilation to fix undeclared variable access?
 
-
 We do not have to. Recompilation would only be needed to remove the Undeclared read to make it fast *and* to make "references" to that var explicit (for the IDE).
 
 By late-binding Undeclared access, we could in case that a recompile is not possible, make the late-bound version do the right thing. 
@@ -73,17 +72,16 @@ By late-binding Undeclared access, we could in case that a recompile is not poss
 	- but it would work. This would e.g. mean that methods on the stack would be able to work after a var is defined
 	
 # What do we want?
-==================
+
 - In non-interactive mode: code with Undeclards is loadable 
 - The resulting code can be executed in non-interactive mode
 - We want an exception in interactive mode on execute (which shows a menu: define this var!)
 
 # How do we get this?
-=====================
 
 - We compile a message to an instance of an Undeclared Variable
-	- for globals (vars with capital letter), we just compile a #read and #write
-	- for ivars and temps, we compile a send that hands over the current context
+-- for globals (vars with capital letter), we just compile a #read and #write
+-- for ivars and temps, we compile a send that hands over the current context
 
 - read and write check if we are in IDE mode or not
 	yes: Show menu
