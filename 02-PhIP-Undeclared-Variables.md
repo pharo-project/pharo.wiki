@@ -15,8 +15,7 @@ When defining new Globals, it will check if an Undeclared of that name already e
 
 For undeclared local methods, it will just recompile all methods of the class as soon as you add a new ivar, the value stored in the global is not retrieved (it is just one value, for an ivar it makes not much sense to recover that. Thus a new ivar starts with nil even though code with an Undeclared of that name has been written to before).
 
-Good Properties
-===============
+# Good Properties
 
 - We can load uses before definitions in non-interactive mode
 - We are asked to define a Variable of compile when in interactive mode
@@ -28,8 +27,7 @@ Good Properties
 	But Caveat! It only is correct for Globals! For ivars it just has one global representing what should be per-object state.
 
 
-Problem 1: Undeclared can be executed at runtime with no User Feedback
-==========
+# Problem 1: Undeclared can be executed at runtime with no User Feedback
 
 If you have an Undeclared, it reads as nil and we can write to it as a global. 
 
@@ -42,8 +40,7 @@ But on the other hand, it is bad:
 		- This is especially bad as the resulting execution uses a Global for a variable that is instance state and hides
 		the fact that execution is completely incorrect, see the next point.
 
-Problem 2: All Undeclared Variable are modeled as Globals
-==========
+# Problem 2: All Undeclared Variable are modeled as Globals
 
 An undeclared instance var or temp leads to one shared global of that name.
 
@@ -55,20 +52,19 @@ compiling what should be a temp as an ivar is much better than what we have now,
 I am sure we can come up with a good heuristic if a variable should be a temp or not.
 
 
-Small bad properties:
-=========
+# Small bad properties:
 - To fix the instance state, we need the compile and thus rely on the compiler anyway.
 - Due to combining "save" and "compile", we forcing the programmer to define a variable every time a method is saved
 
 
 # What is the relationship to late-binding global access?
-========================================
+
 I would argue that this is related, but independent of the idea of late-binding global access in general.
-	- We have to support undeclared local variables, too 
-	- We can late-bind *Undeclared* access without having to late bind *all* global access
+- We have to support undeclared local variables, too 
+- We can late-bind *Undeclared* access without having to late bind *all* global access
 	
 # Would it be a problem to rely on recompilation to fix undeclared variable access?
-======
+
 
 We do not have to. Recompilation would only be needed to remove the Undeclared read to make it fast *and* to make "references" to that var explicit (for the IDE).
 
