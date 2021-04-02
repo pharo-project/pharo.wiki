@@ -68,8 +68,11 @@ I would argue that this is related, but independent of the idea of late-binding 
 We do not have to. Recompilation would only be needed to remove the Undeclared read to make it fast *and* to make "references" to that var explicit (for the IDE).
 
 By late-binding Undeclared access, we could in case that a recompile is not possible, make the late-bound version do the right thing. 
-	- This would just be slower
-	- but it would work. This would e.g. mean that methods on the stack would be able to work after a var is defined
+- This would just be slower
+- but it would work. This would e.g. mean that methods on the stack would be able to work after a var is defined
+
+If we compile explicit read and write to the Undeclared, we could even fix that and replace it (without the need of a compiler) with the now valid variable after it has been defined. This would then just leave the difference of "pushLiteralVariable" vs. "pushLiteral, send, execute quickReturn" when e.g loading code without a compiler.
+
 	
 # What do we want?
 
