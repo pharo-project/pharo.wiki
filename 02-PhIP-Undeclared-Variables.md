@@ -4,8 +4,8 @@ Undeclared Variables that are used (read or written), but not defined. As such, 
 
 They are handled differently in interactive and non-interactive mode: In interactive mode, we raise an exception that shows to the developer a menu that allows the developer to define the variable.
 
-	- The resulting infrastructure on the compiler side is a bit complex, see the exception "ReparseAfterSourceEditing".
-	- The user interaction can be annoying as it raises dialogs for each var. 
+- The resulting infrastructure on the compiler side is a bit complex, see the exception "ReparseAfterSourceEditing".
+- The user interaction can be annoying as it raises dialogs for each var. 
 
 For the case of compiling an Undeclared:
 
