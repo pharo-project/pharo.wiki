@@ -22,7 +22,7 @@ commentSourcePointer should be in the Class. This way we do not have to have a n
 
 This change is quite easy but will lead to some deprecated method in the level of the ClassOrganizer.
 
-I think the only reason why this was not done was that nobody dared to add an invar to Class, which is hard to do without
+I think the only reason why this was not done was that nobody dared to add an ivar to Class, which is hard to do without
 a boostrap.
 
 
