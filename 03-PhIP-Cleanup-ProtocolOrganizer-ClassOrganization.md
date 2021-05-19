@@ -16,7 +16,7 @@ We should clean this up step-by-step to, for one, save memory and for simplicity
 - Step 2: Merge ClassOrganization and ProtocolOrganizer
 - Step 3: remove the Organizer and let ClassDescription handle it.
 
-# Step 1: commentSourcePointer should be defined by class "Class"
+# Step 1: Move commentSourcePointer to class "Class"
 
 commentSourcePointer should be in the Class. This way we do not have to have a nil ivar for every metaclass.
 
