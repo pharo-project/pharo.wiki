@@ -24,9 +24,6 @@ to do so when accepting a method.
 
 - [02-PhIP-Undeclared-Variables](02-PhIP-Undeclared-Variables): will improve Undeclared Variables to raise repair actions at runtime (e.g. when
 running tests interactively), improving the situation even more.
-	
-- Future PHiP: Object Logging of Compiler exceptions (and others)
+- [XX-PhIP-Object-Logger](04-PhIP-Object-Logger): Object Logging of Compiler exceptions. 
 
-We want to add an "object logger" that will log to an "object transcript" events like "undeclared variable compiled".
-This will then provide a "repair" action in addition to the one in the text editor. But even without this, we should to the
-ReparseAfterSourceEditing cleanup already. 
+
