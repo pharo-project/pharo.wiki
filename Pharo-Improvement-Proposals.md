@@ -7,8 +7,8 @@ This is a list of possible improvements for Pharo10 (or even later). Comments ar
 
 The following proposals are incomplete (or even just collections of notes around a topic)
 
-- [XX-PhIP-Object-Logger](04-PhIP-Object-Logger)
-- [XX-PhIP-RPackage](04-PhIP-RPackage)
+- [XX-PhIP-Object-Logger](XX-PhIP-Object-Logger)
+- [XX-PhIP-RPackage](XX-PhIP-RPackage)
 - [XX-PhIP-Code-MetaData](XX-PhIP-Code-MetaData)
 - [XX-PhIP-CompiledMethod-Flags](XX-PhIP-CompiledMethod-Flags)
 
