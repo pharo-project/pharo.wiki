@@ -18,5 +18,5 @@ This would hard-code a certain pre-defined set of flags instead of using method 
 
 For compiler options:
 The compiler is defined per class. Maybe we need to make the compiler options used explicit in the class and thus the method can just
-defer to its class to find out which options were used for compilation. The problem with this is that it makes methods rely on the class even more and would not allow compiling methods without a class (e.g. lile a doit now)
+defer to its class to find out which options were used for compilation. The problem with this is that it makes methods rely on the class even more and would not allow compiling methods without a class (e.g. like what a doit dows now)
 
