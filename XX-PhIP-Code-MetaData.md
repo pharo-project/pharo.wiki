@@ -15,6 +15,7 @@ This is a scratchpad for listing current problems and ideas related to code meta
 
 ## What are the problems?
 
+- not usiform. Every use case has to reinvent how to do it
 - Manifest based rule data is stored as serialized Ring1 objects
 - it contains a data (which uses memory)
 - there is no cleanup: if a method gets removed, the old data stays in the system forever
