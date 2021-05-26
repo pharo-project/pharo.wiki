@@ -7,10 +7,9 @@ This is a scratchpad for listing current problems and ideas related to code meta
 ## Where do we use methods now to store metadata?
 
 - we use the class "XXXManifest" for storing meta data 
--- package comment is class comment of that class
--- we store false positives and "turned off" rules per method there
-
--  we tag abstract classed using a method #isAbstract
+- package comment is class comment of that class
+- we store false positives and "turned off" rules per method there
+- we tag abstract classed using a method #isAbstract
 
 
 ## What are the problems?
