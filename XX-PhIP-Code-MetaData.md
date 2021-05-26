@@ -15,7 +15,7 @@ This is a scratchpad for listing current problems and ideas related to code meta
 
 ## What are the problems?
 
-- not usiform. Every use case has to reinvent how to do it
+- not uniform. Everytime we want to add meta data, we have to reinvent how to do it (even if we use the manifest)
 - Manifest based rule data is stored as serialized Ring1 objects
-- it contains a data (which uses memory)
+- it contains a date (which uses memory) --> we can get the data info from the git commit
 - there is no cleanup: if a method gets removed, the old data stays in the system forever
