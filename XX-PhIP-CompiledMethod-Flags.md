@@ -12,7 +12,7 @@ for boolean flags for many methods would be wasteful.
 
 We could add an integer to the literals that encoded all enabled/disabled options.
 
-This would hard-code a certain pre-defined set of flags instead of using method properties. 
+This would hard-code a certain pre-defined set of flags instead of using method properties. It could be used for compiler flags, but in addition for isFFIMethod and halt tagging, too.
 
 # Alternative solution
 
