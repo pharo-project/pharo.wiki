@@ -11,5 +11,7 @@ The following proposals are incomplete (or even just collections of notes around
 - [XX-PhIP-RPackage](XX-PhIP-RPackage)
 - [XX-PhIP-Code-MetaData](XX-PhIP-Code-MetaData)
 - [XX-PhIP-CompiledMethod-Flags](XX-PhIP-CompiledMethod-Flags)
+- [XX-PhIP-Requestor-Variables](XX-PhIP-Requestor-Variables)
+
 
 
