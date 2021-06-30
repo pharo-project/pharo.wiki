@@ -23,3 +23,7 @@ sending #lookupVar: to a  RequestorScope creates the binding in the requestor (t
 The repair action then would be the same that we use for other undeclared variables.
 
 - The fixing code should ask the outer scopes if they can provide a definition --> this would allow to define global and shared vars, too.
+
+# Related PHiPs
+
+- [02-PhIP-Undeclared-Variables](02-PhIP-Undeclared-Variables): will improve Undeclared Variables to raise repair actions at runtime (e.g. when executing DoIs in the Playground)
