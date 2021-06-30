@@ -2,9 +2,9 @@
 
 When assigning a variable that starts with a lower case letter, the compiler will automatically add a binding to the requestor.
 
-How is this implemented? 
+## How is this implemented? 
 
-## sending #lookupVar: to a  RequestorScope creates the binding in the requestor (the tool) silently.
+sending #lookupVar: to a  RequestorScope creates the binding in the requestor (the tool) silently.
 	
 	
 # Why is this bad?
