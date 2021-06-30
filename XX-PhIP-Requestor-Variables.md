@@ -15,7 +15,7 @@ sending #lookupVar: to a  RequestorScope creates the binding in the requestor (t
 -- hard to understand: asking if a variable exists --> no creation, #lookupVar:, does create. Has led to bugs in the past.
 -- hard coded logic. E.g. we check for uppercase in the variable lookup of the RequestorScope
 
-#What can we do instead?
+# What can we do instead?
 
 - The workspace could just show the undeclared variable with a gutter icon that allows a repair action. 
 - With Undeclared Variables in Pharo10, we will force user interaction on assign --> This would allow us to open a fixed dialog at execution
