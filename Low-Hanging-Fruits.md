@@ -1,6 +1,19 @@
 
 - Spotter removal 
 - Editor removal
+- Eye Inspector removal
 - RB2/RB1
 - Processes fixes
-- Method tonel
+- Method in tonel format in Calypso
+- Microdown V2.0
+- Better CDParser
+- Using UndefinedClasses
+- Prof Stef ++ 
+- Spec1 out
+- Better rich text
+- include Rewrite Tool
+- Help in Microdown
+- DrTests
+- SUnit revisited
+- Chunk format in Tonel
+- Categories vs. protocol
