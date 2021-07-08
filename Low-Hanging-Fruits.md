@@ -1,6 +1,6 @@
 
 - Spotter removal 
-- Editor removal
+- Old Editor removal
 - Eye Inspector removal
 - RB2/RB1
 - Processes fixes
@@ -16,4 +16,6 @@
 - DrTests
 - SUnit revisited
 - Chunk format in Tonel
-- Categories vs. protocol
+- Method Categories vs. protocol [03-PhIP-Cleanup-ProtocolOrganizer](https://github.com/pharo-project/pharo/wiki/03-PhIP-Cleanup-ProtocolOrganizer-ClassOrganization)
+- Class Category: replace with RPackage
+- remove Ring1
