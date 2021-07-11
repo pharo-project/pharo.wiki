@@ -19,3 +19,5 @@
 - Method Categories vs. protocol [03-PhIP-Cleanup-ProtocolOrganizer](https://github.com/pharo-project/pharo/wiki/03-PhIP-Cleanup-ProtocolOrganizer-ClassOrganization)
 - Class Category: replace with RPackage
 - remove Ring1
+- optional Pharo projects
+- Console
