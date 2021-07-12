@@ -21,3 +21,6 @@
 - remove Ring1
 - optional Pharo projects
 - Console
+- UIManager cleanup: use UI interaction objects
+- new iceberg repair option to adopt a commit when no changes in sources (e.g. change in a resource, rebase)
+
