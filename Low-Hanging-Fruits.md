@@ -13,6 +13,8 @@
 - Better rich text
 - include Rewrite Tool
 - Help in Microdown
+- Better Browse/Implementor/... with basic and fallback
+- A pass on selectorNavigator
 - DrTests
 - SUnit revisited
 - Chunk format in Tonel
