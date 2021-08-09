@@ -1,18 +1,19 @@
-
-- Spotter removal 
+- [ Done ] GT removal
+- [ Done ] GT Tools removal
 - Old Editor removal
-- Eye Inspector removal
 - RB2/RB1
 - Processes fixes
-- Method in tonel format in Calypso
-- Microdown V2.0
+- [ Optional -- Stef ] Method in tonel format in Calypso
+- [ Stef current ] Microdown V2.0
+- [ Current ] Help in Microdown
+- 
 - Better CDParser
 - Using UndefinedClasses
 - Prof Stef ++ 
 - Spec1 out
+-- rewrite dependency analyser
 - Better rich text
 - include Rewrite Tool
-- Help in Microdown
 - Better Browse/Implementor/... with basic and fallback
 - A pass on selectorNavigator
 - DrTests
@@ -21,7 +22,7 @@
 - Method Categories vs. protocol [03-PhIP-Cleanup-ProtocolOrganizer](https://github.com/pharo-project/pharo/wiki/03-PhIP-Cleanup-ProtocolOrganizer-ClassOrganization)
 - Class Category: replace with RPackage
 - remove Ring1
-- optional Pharo projects
+- [ Stef Sync with Pablo ] Optional Pharo projects
 - Console
 - UIManager cleanup: use UI interaction objects
 - new iceberg repair option to adopt a commit when no changes in sources (e.g. change in a resource, rebase)
