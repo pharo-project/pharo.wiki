@@ -6,7 +6,6 @@
 - [ Optional -- Stef ] Method in tonel format in Calypso
 - [ Stef current ] Microdown V2.0
 - [ Current ] Help in Microdown
-- 
 - Better CDParser
 - Using UndefinedClasses
 - Prof Stef ++ 
