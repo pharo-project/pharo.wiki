@@ -34,11 +34,10 @@ If you have an Undeclared, it reads as nil and we can write to it as a global.
 This is for one good, as being able to execute such code in non-interactive mode is nice.
 
 But on the other hand, it is bad:
-	- If an Undeclared is sneaking in, the Programmer might find it very late. Executing code with tests will not find it!
-	- It is very very confusing to the developers. We are getting bug reports for this regularly!
-		- Non-interactive compile happens more often than you think, e.g. on removing an ivar from a class
-		- This is especially bad as the resulting execution uses a Global for a variable that is instance state and hides
-		the fact that execution is completely incorrect, see the next point.
+- If an Undeclared is sneaking in, the Programmer might find it very late. Executing code with tests will not find it!
+- It is very very confusing to the developers. We are getting bug reports for this regularly!
+-- Non-interactive compile happens more often than you think, e.g. on removing an ivar from a class
+-- This is especially bad as the resulting execution uses a Global for a variable that is instance state and hides the fact that execution is completely incorrect, see the next point.
 
 # Problem 2: All Undeclared Variable are modeled as Globals
 
