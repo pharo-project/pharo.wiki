@@ -1,5 +1,3 @@
-- [ Done ] GT removal
-- [ Done ] GT Tools removal
 - Old Editor removal
 - RB2/RB1
 - Processes fixes
